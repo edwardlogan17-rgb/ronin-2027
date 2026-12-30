@@ -1,17 +1,13 @@
 {
-  "name": "RONIN 2027",
-  "short_name": "RONIN",
+  "name": "RONIN 2027 — The Way of Self-Mastery",
+  "short_name": "RONIN 2027",
+  "description": "A personal quest system for discipline, martial arts, business, knowledge and reflection.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#090909",
   "theme_color": "#090909",
   "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }

@@ -1,11 +1,24 @@
-RONIN 2027 — Detailed PWA
+RONIN 2027 — QUEST SYSTEM UPDATE
 
-Run locally (Python required):
-  python3 -m http.server 8000
-Then open http://localhost:8000
+Files:
+- index.html: main app
+- icon.svg: app icon
+- manifest.webmanifest: install metadata
+- sw.js: offline cache and update version
 
-For Android installation and offline support, deploy these files to an HTTPS static host, open the URL in Chrome, then choose Install app / Add to Home screen.
+Deploy:
+1. Extract this ZIP.
+2. Upload all four files to the root of your existing GitHub Pages repository, replacing the old index.html and adding/updating the other files.
+3. Commit the changes.
+4. Open the site and refresh. If the old version remains, close the installed PWA and clear the site's cached data, then reopen.
 
-Features: dashboard, daily planner, habit tracker, martial arts log, PHP finance ledger, goal targets, knowledge library, journal, quarterly missions, JSON backup/restore, local device storage, offline cache.
+Data:
+- The app continues using the existing localStorage key `ronin_detailed`.
+- Existing habits, training, finance, goals, journal, missions and XP data are preserved when the browser has the old app data.
+- Use Backup before deployment as a precaution. Restore accepts a RONIN JSON backup.
+- Data remains local to each browser/device; this update does not add cloud sync.
 
-Privacy: data is saved in browser localStorage on each device. There is no cloud sync or account login. Back up regularly; clearing browser/site data may erase records. Import replaces current app data.
+Quest system:
+- Status: editable character identity, rank, level, XP and six stats.
+- Quests: four daily quests and a weekly training challenge tracker.
+- Existing tabs and tools remain available.
